@@ -14,17 +14,17 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-08-23",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年8月23日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-21",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 338,
+    "records": 339,
     "files": 47,
-    "with_coordinates": 167
+    "with_coordinates": 168
   },
   "labels": {
     "ledger_id": "台帳ID",
@@ -51,28 +51,28 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 338,
-    "managed_id": 338,
-    "category_code": 338,
-    "category_name": 338,
-    "url": 338,
-    "name": 338,
-    "name_kana": 338,
-    "types": 338,
-    "notes": 202,
-    "designation_kind": 338,
-    "designation_number": 270,
-    "designated_date": 338,
-    "criteria": 183,
-    "prefecture": 338,
-    "address": 53,
-    "latitude": 167,
-    "longitude": 167,
-    "protection_organization": 338,
-    "description": 315,
-    "detailed_description": 177,
-    "has_attachment": 338,
-    "has_photo": 338
+    "ledger_id": 339,
+    "managed_id": 339,
+    "category_code": 339,
+    "category_name": 339,
+    "url": 339,
+    "name": 339,
+    "name_kana": 339,
+    "types": 339,
+    "notes": 203,
+    "designation_kind": 339,
+    "designation_number": 271,
+    "designated_date": 339,
+    "criteria": 184,
+    "prefecture": 339,
+    "address": 54,
+    "latitude": 168,
+    "longitude": 168,
+    "protection_organization": 339,
+    "description": 316,
+    "detailed_description": 178,
+    "has_attachment": 339,
+    "has_photo": 339
   },
   "facets": {
     "types": {
@@ -85,13 +85,13 @@
       "年中行事": 34,
       "田楽": 26,
       "生産・生業": 25,
-      "民俗技術": 19,
+      "民俗技術": 20,
       "その他": 18,
       "娯楽・競技": 11,
       "延年・おこない": 7,
       "人生・儀礼": 6,
       "語り物・祝福芸": 6,
-      "衣食住": 3,
+      "衣食住": 4,
       "社会生活（民俗知識）": 2
     },
     "prefecture": {
@@ -136,21 +136,21 @@
       "徳島県": 4,
       "群馬県": 4,
       "香川県": 4,
+      "高知県": 4,
       "鳥取県": 4,
       "愛媛県": 3,
       "茨城県": 3,
-      "高知県": 3,
       "北海道": 2,
       "大阪府": 2
     },
     "criteria": {
       "（一）由来、内容等において我が国民の基盤的な生活文化の特色を示すもので典型的なもの": 136,
-      "（三）地域的特色を示すもの": 47,
+      "（三）地域的特色を示すもの": 48,
       "（二）芸能の変遷の過程を示すもの": 28,
       "（二）技術の変遷の過程を示すもの": 4
     },
     "designation_kind": {
-      "指定": 338
+      "指定": 339
     }
   },
   "files": [
@@ -386,7 +386,7 @@
       "path": "data/39_kochi.jsonl",
       "area_code": "39",
       "area_name": "高知県",
-      "records": 3
+      "records": 4
     },
     {
       "path": "data/40_fukuoka.jsonl",
